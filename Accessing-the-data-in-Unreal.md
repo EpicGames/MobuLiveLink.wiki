@@ -12,6 +12,8 @@ If the object you are streaming has a skeleton in Unreal then you can use an Ani
 
 If your object does not have a Skeleton such as a Camera you can use a Component on your Actor to get the Subject Data. I have created a very basic example which lets you access the Transforms and Parameters of a subject in a plugin which you can download for 4.18 and 4.19 below.
 
+A much more fully featured plugin is in development which will support access of Metadata and Timecode, lets you drive actors and meshes in editor and preserves the hierarchy of the transforms. This should be released relatively soon.
+
 A video showing the usage of the plugin for accessing a Camera's data can be found here: [https://epicgames.box.com/s/n2euivv1ewsrz55rirv2edu8uwdrszyk](https://epicgames.box.com/s/n2euivv1ewsrz55rirv2edu8uwdrszyk)
 
 If you are comfortable in C++ this is easy to extend this should you require more information about the Subject such as Bone Parents or Timecode.
