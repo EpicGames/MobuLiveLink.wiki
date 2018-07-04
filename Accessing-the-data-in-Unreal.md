@@ -1,3 +1,6 @@
+# Connecting to Unreal
+For information on how to connect your MotionBuilder instance to Unreal please refer to the Documentation here: [https://docs.unrealengine.com/en-us/Engine/Animation/Live-Link-Plugin/ConnectingLiveLinktoMobu](https://docs.unrealengine.com/en-us/Engine/Animation/Live-Link-Plugin/ConnectingLiveLinktoMobu)
+
 # Accessing the data in Unreal
 
 For accessing the LiveLink data inside of Unreal you have different options:
