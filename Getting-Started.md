@@ -19,12 +19,10 @@
 2. Clone the repository inside of \<Engine Install Folder>\Engine\Source\Programs
     * For example my Repo folder is called MobuLiveLinkPlugin so the final path should be \<Engine Install Folder>\Engine\Source\Programs\MobuLiveLinkPlugin
 3. run GenerateProjectFiles.bat, you should now have a new program you can build inside of your UE4 solution
-4. In the .build.cs you will need to set your Mobu version (MobuVersionString) and the path to the install folder (MobuInstallFolder)
-    * For example if you are running Mobu 2016 and it's installed in C:\Autodesk\Motionbuilder 2016 then you would have
-    > string MobuVersionString = "2016";
-
+4. Build the MobuLiveLinkPlugin version you would like to build (MobuLiveLinkPlugin2016 to MobuLiveLinkPlugin2019) inside of your UE4 solution
+    * If you have a NotForLicensees error while building, make sure the bNotForLicensees flag is false in MobuLiveLinkPlugin2017.Target.cs
+    * Also check the path of the install folder
     > string MobuInstallFolder = "C:\Autodesk\MotionBuilder " + MobuVersionString;
-5. Build the MobuLiveLinkPlugin program inside of your UE4 solution
 6. The binaries will be places in \<Engine Install Folder>\Engine\Binaries\Win64\MotionBuilder
 7. In Motionbuilder go to Preferences -> SDK and click add, navigate to the binaries folder from above click okay
 8. Restart Motionbuilder
